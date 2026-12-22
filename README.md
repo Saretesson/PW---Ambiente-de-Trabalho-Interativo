@@ -14,7 +14,6 @@ O utilizador pode interagir com diferentes objetos presentes numa secretária vi
 
 A aplicação procura combinar funcionalidade, organização e uma experiência visual agradável.
 
-**Projeto académico desenvolvido no âmbito da unidade curricular de Programação Web — Ano letivo 2026/2027.**
 
 ## 🎯 Objetivos
 
@@ -33,7 +32,6 @@ A aplicação procura combinar funcionalidade, organização e uma experiência 
 | 🧮 Calculadora | Operações matemáticas e percentagens. |
 | 📓 Bloco de notas | Criar, editar, guardar e eliminar notas. |
 | ⏱️ Cronómetro | Iniciar, pausar e reiniciar a contagem. |
-| 🌐 Tradutor | Tradução de texto entre idiomas. |
 | 📋 Lista de tarefas | Criar e gerir tarefas. |
 | 🪟 Sistema de janelas | Abrir, fechar, minimizar e restaurar aplicações. |
 
@@ -43,7 +41,6 @@ O projeto utiliza uma estética kawaii/chubby, com inspiração em ambientes de 
 
 **Características visuais:**
 - Cores pastel.
-- Tons rosa, lilás, azul e creme.
 - Objetos de escritório ilustrados.
 - Animações suaves.
 - Janelas flutuantes.
@@ -115,7 +112,6 @@ cozy-desk/
 └── README.md
 ```
 
-*Estrutura indicativa, sujeita a ajustes após a definição das tecnologias.*
 
 ## 👥 Equipa
 
@@ -123,23 +119,16 @@ Projeto desenvolvido por uma equipa de quatro elementos.
 
 | Elemento | Responsabilidade principal |
 |---|---|
-| Pessoa 1 | Interface e cenário |
-| Pessoa 2 | Sistema de janelas |
-| Pessoa 3 | Ferramentas de produtividade |
-| Pessoa 4 | Dados, integração e documentação |
+| Thaissa | Interface e cenário |
+| Sarah | Sistema de janelas |
+| Miguel | Ferramentas de produtividade |
+| Ana | Dados, integração e documentação |
 
 Os nomes dos elementos serão adicionados posteriormente.
 
 ## 🔄 Metodologia de desenvolvimento
 
 O desenvolvimento será organizado através de Kanban.
-
-### Estados das tarefas
-
-- `To Do` — Por fazer.
-- `In Progress` — Em desenvolvimento.
-- `Review` — Em revisão.
-- `Done` — Concluído.
 
 ### Organização do Git
 
@@ -151,13 +140,13 @@ Exemplos:
 
 ```text
 main
-feature/desk-interface
-feature/window-manager
-feature/calculator
-feature/notes
-feature/stopwatch
-feature/translator
-feature/tasks
+│
+├── dev
+│
+├── Thaissa
+├── Sarah
+├── Miguel
+└── Ana
 ```
 
 ### Convenção de commits
