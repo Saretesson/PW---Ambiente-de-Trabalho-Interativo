@@ -204,5 +204,3 @@ Próximos passos:
 6. Iniciar o desenvolvimento.
 
 ---
-
-### Cozy Desk — Your little productive space. 🎀
