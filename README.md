@@ -8,7 +8,7 @@ Uma secretária virtual interativa para produtividade e organização pessoal.
 
 ## 📌 Sobre o projeto
 
-O **Cozy Desk** é uma aplicação Web que simula um ambiente de trabalho ilustrado e interativo.
+Será uma aplicação Web que simula um ambiente de trabalho ilustrado e interativo.
 
 O utilizador pode interagir com diferentes objetos presentes numa secretária virtual, sendo que cada objeto permite aceder a uma ferramenta de produtividade.
 
@@ -37,7 +37,7 @@ A aplicação procura combinar funcionalidade, organização e uma experiência 
 
 ## 🎨 Identidade visual
 
-O projeto utiliza uma estética kawaii/chubby, com inspiração em ambientes de estudo ilustrados.
+O projeto utiliza uma estética chubby, com inspiração em ambientes de estudo ilustrados.
 
 **Características visuais:**
 - Cores pastel.
@@ -63,8 +63,6 @@ O projeto utiliza uma estética kawaii/chubby, com inspiração em ambientes de 
 - Framework do servidor.
 - Base de dados.
 - Serviço/API de tradução.
-
-A seleção definitiva será feita de acordo com os conteúdos e requisitos da unidade curricular.
 
 ## 🏗️ Arquitetura prevista
 
@@ -124,8 +122,6 @@ Projeto desenvolvido por uma equipa de quatro elementos.
 | Miguel | Ferramentas de produtividade |
 | Ana | Dados, integração e documentação |
 
-Os nomes dos elementos serão adicionados posteriormente.
-
 ## 🔄 Metodologia de desenvolvimento
 
 O desenvolvimento será organizado através de Kanban.
@@ -179,17 +175,3 @@ A documentação completa do projeto será organizada no Notion, incluindo:
 - Planeamento.
 - Distribuição de tarefas.
 - Testes e validação.
-
-## 📌 Estado do projeto
-
-**Estado atual:** Planeamento.
-
-Próximos passos:
-1. Confirmar os requisitos da disciplina.
-2. Definir as tecnologias.
-3. Aprovar a arquitetura.
-4. Criar o protótipo visual.
-5. Configurar o repositório.
-6. Iniciar o desenvolvimento.
-
----
